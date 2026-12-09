@@ -4,12 +4,12 @@ title: "Project AKIRA — Johan Recovery Case"
 version: "2026-12-09"
 authors:
   - name: "Project AKIRA / Angel"
-repository-code: "https://github.com/BlackGhostAlpha1/Project-Akira-Johan-Recovery"
+repository-code: "https://github.com/BlackGhostAlpha1/AKIRA-Case-001-Johan-Recovery"
 preferred-citation:
   type: report
   title: "AKIRA Case Study 001 — Johan & Roberto"
   authors:
     - name: "Project AKIRA / Angel"
   year: 2026
-  url: "https://github.com/BlackGhostAlpha1/Project-Akira-Johan-Recovery/blob/main/docs/case-study.md"
+  url: "https://github.com/BlackGhostAlpha1/AKIRA-Case-001-Johan-Recovery/blob/main/docs/case-study.md"
   version: "2026-12-07"
