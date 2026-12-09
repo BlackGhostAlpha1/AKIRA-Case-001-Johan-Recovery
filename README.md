@@ -8,7 +8,7 @@ This repository intentionally does **not** contain raw registry hives, forensic 
 
 Start with the [expanded forensic case study](docs/case-study.md), including separate Johan and Roberto mechanism diagrams, binary examination results, diagnostic limitations, failed repair approaches and verified recovery outcomes. See also [root-cause assessment](docs/root-cause.md), [recovery](docs/recovery.md), [validation](docs/validation.md), [provenance](PROVENANCE.md) and [copyright](COPYRIGHT.md).
 
-The December 4 SHA256SUMS.txt is the historical baseline manifest, not a checksum list for later documentation revisions. Git commit history records subsequent updates. No proprietary implementation or raw evidence is released by the expanded narrative.
+The December 4 SHA256SUMS.txt is the historical baseline manifest, not a checksum list for later documentation revisions. The official public repository was initialized on December 9, 2026 from the reviewed staging snapshot; earlier staging commits are not part of this public history. Subsequent public revisions are recorded in this repository's Git commit history. No proprietary implementation or raw evidence is released by the expanded narrative.
 
 ## Important scope note
 
