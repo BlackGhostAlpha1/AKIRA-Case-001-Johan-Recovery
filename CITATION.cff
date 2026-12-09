@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this case study, please cite the preferred report citation below."
+title: "Project AKIRA — Johan Recovery Case"
+version: "2026-12-09"
+authors:
+  - name: "Project AKIRA / Angel"
+repository-code: "https://github.com/BlackGhostAlpha1/Project-Akira-Johan-Recovery"
+preferred-citation:
+  type: report
+  title: "AKIRA Case Study 001 — Johan & Roberto"
+  authors:
+    - name: "Project AKIRA / Angel"
+  year: 2026
+  url: "https://github.com/BlackGhostAlpha1/Project-Akira-Johan-Recovery/blob/main/docs/case-study.md"
+  version: "2026-12-07"
